@@ -3,7 +3,7 @@
 Visual previews for **Apex Concept Coaching Academy (FC Road, Shivajinagar, Pune)**:
 
 1. **Task 3 Overview Banner (SEO · Blog · Prompt · Workflow)**
-   ![Task 3 Overview Banner](0-task3-linkedin-banner.png)
+   ![Task 3 Overview Banner](task_3.webp)
 
 2. **Hub-and-Spoke SEO Cluster Architecture**
    ![SEO Cluster Strategy](3-seo-cluster-strategy.png)

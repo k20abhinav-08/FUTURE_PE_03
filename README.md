@@ -17,7 +17,7 @@ A reusable, agency-grade **AI SEO Content Cluster System** that turns verified l
 ---
 
 ## 2. Visual Previews & SEO Content Cluster Strategy
-![Task 3 Overview Banner](Screenshots/0-task3-linkedin-banner.png)
+![Task 3 Overview Banner](Screenshots/task_3.webp)
 ![Hub-and-Spoke SEO Cluster Strategy](Screenshots/3-seo-cluster-strategy.png)
 ![Pillar Blog & On-Page SEO Hub](Screenshots/1-pillar-blog-hub.png)
 
@@ -52,5 +52,5 @@ All reusable prompts are kept simple and copy-paste ready in [prompts/SEO_PROMPT
 ## 5. Repository Structure
 - `prompts/` — Reusable SEO cluster prompts ([SEO_PROMPT_SYSTEM.md](prompts/SEO_PROMPT_SYSTEM.md), [seo-prompt-templates.json](prompts/seo-prompt-templates.json))
 - `outputs/` — Complete SEO Content Pack: [KEYWORD_AND_INTENT_STRATEGY.md](outputs/KEYWORD_AND_INTENT_STRATEGY.md), [PILLAR_BLOG.md](outputs/PILLAR_BLOG.md), [SUPPORTING_BLOGS.md](outputs/SUPPORTING_BLOGS.md), [seo-content-cluster.json](outputs/seo-content-cluster.json), and live HTML preview [blog-website.html](outputs/blog-website.html)
-- `Screenshots/` — Ready-to-share visual previews ([Screenshots/README.md](Screenshots/README.md), `0-task3-linkedin-banner.png`, `1-pillar-blog-hub.png`, `2-supporting-blog-fc-road.png`, `3-seo-cluster-strategy.png`)
+- `Screenshots/` — Ready-to-share visual previews ([Screenshots/README.md](Screenshots/README.md), `task_3.webp`, `1-pillar-blog-hub.png`, `2-supporting-blog-fc-road.png`, `3-seo-cluster-strategy.png`)
 - `docs/` — [LINKEDIN_AND_CLIENT_HANDOFF.md](docs/LINKEDIN_AND_CLIENT_HANDOFF.md)
