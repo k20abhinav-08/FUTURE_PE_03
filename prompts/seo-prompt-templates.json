@@ -1,0 +1,36 @@
+{
+  "version": "1.0.0",
+  "systemName": "Simple Local SEO Content Cluster Prompts",
+  "freeResearchTools": [
+    "Google Search (Auto-suggest + People Also Ask)",
+    "Google Trends",
+    "AnswerThePublic"
+  ],
+  "rules": [
+    "Use ONLY verified business facts—never invent fees, discounts, or rank guarantees.",
+    "Include city and neighbourhood names naturally.",
+    "Connect 1 Pillar Blog with 4 Supporting Blogs using descriptive internal links."
+  ],
+  "templates": {
+    "mainClusterPrompt": {
+      "title": "Main SEO Cluster Prompt",
+      "template": "Act as a Local SEO Writer.\n\nCreate an SEO blog plan for [Business Name] ([Business Type]) in [City / Area].\n\nBusiness Facts (use ONLY these):\n- Services: [List 2–3 main services]\n- Target Customers: [Who you serve]\n- Key Strength: [What makes you different]\n- Hours & Contact: [Working hours, phone, email]\n- Offer / Pricing Note: [Free trial or pricing policy—never invent prices]\n\nPlease output:\n1. 1 Primary Keyword + 4 Supporting Keywords with Search Intent (Informational, Commercial, or Local).\n2. 1 Pillar Blog (H1–H3 outline + helpful long-form article + clear CTA).\n3. 4 Supporting Blogs (FAQs, specific service, location-based, problem-solving) with internal links back to the Pillar Blog."
+    },
+    "keywordPrompt": {
+      "title": "Keyword & Search Intent Prompt",
+      "template": "List 1 main keyword and 4 supporting local SEO keywords for a [Business Type] in [City / Area] offering [Services]. For each keyword, label the search intent (Informational, Commercial, or Local) and 3 real customer questions."
+    },
+    "outlinePrompt": {
+      "title": "H1–H3 Blog Outline Prompt",
+      "template": "Create a clear H1–H3 SEO outline for \"[Blog Title]\" targeting \"[Target Keyword]\" for [Business Name] in [City / Area]. Include an intro, practical checklist/steps, FAQs, internal link spots, and a helpful CTA."
+    },
+    "writerPrompt": {
+      "title": "Long-Form Blog Writer Prompt",
+      "template": "Write a clear, helpful blog post following this H1–H3 outline for [Business Name] in [City / Area]. Use short paragraphs, bullet points, natural city/area mentions, and ONLY these verified facts: [Paste Business Facts]. Add internal links to [Related Blog Titles] and end with a polite CTA for [Offer / Contact]."
+    },
+    "internalLinkingPrompt": {
+      "title": "Internal Linking Prompt",
+      "template": "Suggest natural anchor text to connect our Pillar Blog (\"[Pillar Title]\") with our 4 Supporting Blogs (\"[Supporting Titles]\") so readers and Google can navigate easily."
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "version": "1.0.0",
+  "business": {
+    "name": "Apex Concept Coaching Academy",
+    "category": "Coaching & Educational Institute",
+    "location": "FC Road, Shivajinagar, Pune",
+    "hours": "7:30 AM – 8:00 PM (Monday to Saturday)",
+    "contact": "+91 98220 55667 | admissions@apexconcept.example",
+    "experience": "8 years of classroom mentoring in Pune",
+    "usp": "Maximum 20 students per batch with weekly individual feedback rather than crowded lecture halls.",
+    "pricingPolicy": "Batch fee schedule shared during free academic counselling session.",
+    "verifiedOffer": "Free 2-class diagnostic trial available for new Grade 9–12 students."
+  },
+  "contentCluster": {
+    "pillar": {
+      "title": "Best Coaching Institute in Pune for Class 9 to 12: Small-Batch Programs, Weekly Testing & What Parents Should Expect",
+      "slug": "/blog/best-coaching-institute-pune-class-9-to-12",
+      "primaryKeyword": "best coaching institute in Pune for Class 9 to 12",
+      "searchIntent": "Commercial Investigation",
+      "file": "outputs/PILLAR_BLOG.md",
+      "linksTo": [
+        "supporting-1",
+        "supporting-2",
+        "supporting-3",
+        "supporting-4"
+      ]
+    },
+    "supportingBlogs": [
+      {
+        "id": "supporting-1",
+        "type": "Location + Service",
+        "title": "Class 9 & 10 Foundation Coaching on FC Road, Pune — Building Maths & Science Clarity Early",
+        "slug": "/blog/class-9-10-foundation-coaching-fc-road-pune",
+        "primaryKeyword": "Class 9 and 10 foundation coaching in FC Road Pune",
+        "searchIntent": "Local Transactional",
+        "file": "outputs/SUPPORTING_BLOGS.md#supporting-blog-1-class-9--10-foundation-coaching-on-fc-road-pune",
+        "linksTo": ["pillar", "supporting-4"]
+      },
+      {
+        "id": "supporting-2",
+        "type": "Specific Service",
+        "title": "Class 11 & 12 Physics, Chemistry & Mathematics Coaching in Shivajinagar, Pune",
+        "slug": "/blog/class-11-12-pcm-coaching-shivajinagar-pune",
+        "primaryKeyword": "Class 11 and 12 PCM coaching classes in Shivajinagar Pune",
+        "searchIntent": "Commercial / Service-Specific",
+        "file": "outputs/SUPPORTING_BLOGS.md#supporting-blog-2-class-11--12-physics-chemistry--mathematics-coaching-in-shivajinagar-pune",
+        "linksTo": ["pillar", "supporting-4"]
+      },
+      {
+        "id": "supporting-3",
+        "type": "Problem-Specific",
+        "title": "How to Choose the Right Maths & Science Coaching Institute in Pune (7-Point Checklist)",
+        "slug": "/blog/how-to-choose-maths-science-coaching-pune",
+        "primaryKeyword": "how to choose maths and science coaching in Pune",
+        "searchIntent": "Informational",
+        "file": "outputs/SUPPORTING_BLOGS.md#supporting-blog-3-how-to-choose-the-right-maths--science-coaching-institute-in-pune",
+        "linksTo": ["pillar", "supporting-1", "supporting-2"]
+      },
+      {
+        "id": "supporting-4",
+        "type": "FAQ / Comparison",
+        "title": "Small-Batch Coaching vs. Large Lecture Halls in Pune: Weekend Tests & Doubt FAQs",
+        "slug": "/blog/small-batch-coaching-vs-large-lecture-halls-pune",
+        "primaryKeyword": "small batch coaching vs big coaching centres in Pune",
+        "searchIntent": "Informational -> Commercial",
+        "file": "outputs/SUPPORTING_BLOGS.md#supporting-blog-4-small-batch-coaching-vs-large-lecture-halls-in-pune-weekend-tests--doubt-faqs",
+        "linksTo": ["pillar", "supporting-3"]
+      }
+    ]
+  }
+}

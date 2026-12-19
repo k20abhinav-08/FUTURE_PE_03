@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Concept Coaching Academy — Pune Class 9–12 SEO Blog Hub</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+  <!-- Top Bar -->
+  <header class="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+      <div class="flex items-center gap-3">
+        <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-700 text-sm font-bold text-white">AC</span>
+        <div>
+          <p class="text-sm font-bold text-slate-900">Apex Concept Coaching Academy</p>
+          <p class="text-xs text-slate-500">FC Road, Shivajinagar, Pune · Class 9–12 Maths &amp; Science</p>
+        </div>
+      </div>
+      <div class="hidden items-center gap-4 text-sm sm:flex">
+        <span class="rounded-full bg-indigo-50 px-3 py-1 text-xs font-semibold text-indigo-700">Max 20 Students / Batch</span>
+        <a href="#trial" class="rounded-xl bg-indigo-700 px-4 py-2 text-xs font-semibold text-white transition hover:bg-indigo-800">
+          Book Free 2-Class Trial
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Blog Cluster Switcher Banner -->
+  <section class="bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 text-white">
+    <div class="mx-auto max-w-6xl px-6 py-12">
+      <p class="text-xs font-semibold uppercase tracking-wider text-indigo-300">
+        Task 3 SEO Content Cluster · Live Blog Preview
+      </p>
+      <h1 class="mt-2 text-2xl font-extrabold tracking-tight sm:text-4xl">
+        Apex Concept Coaching Academy — Pune Student &amp; Parent Blog Hub
+      </h1>
+      <p class="mt-3 max-w-2xl text-sm leading-relaxed text-slate-300">
+        1 Long-Form Pillar Blog + 4 Internally Linked Supporting Articles targeting local Pune Class 9–12 search intent (FC Road &amp; Shivajinagar). Click any article below to read it live.
+      </p>
+
+      <!-- Cluster Tabs -->
+      <div id="cluster-tabs" class="mt-6 flex flex-wrap gap-2">
+        <button data-tab="pillar" class="tab-btn rounded-xl bg-indigo-500 px-4 py-2 text-xs font-semibold text-white shadow">
+          ★ Pillar: Best Coaching in Pune (9–12)
+        </button>
+        <button data-tab="s1" class="tab-btn rounded-xl border border-white/20 bg-white/10 px-4 py-2 text-xs font-medium text-slate-200 hover:bg-white/20">
+          1. Class 9–10 Foundation (FC Road)
+        </button>
+        <button data-tab="s2" class="tab-btn rounded-xl border border-white/20 bg-white/10 px-4 py-2 text-xs font-medium text-slate-200 hover:bg-white/20">
+          2. Class 11–12 PCM (Shivajinagar)
+        </button>
+        <button data-tab="s3" class="tab-btn rounded-xl border border-white/20 bg-white/10 px-4 py-2 text-xs font-medium text-slate-200 hover:bg-white/20">
+          3. How to Choose Coaching (Checklist)
+        </button>
+        <button data-tab="s4" class="tab-btn rounded-xl border border-white/20 bg-white/10 px-4 py-2 text-xs font-medium text-slate-200 hover:bg-white/20">
+          4. Small-Batch vs Large Halls FAQs
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content + SEO Sidebar -->
+  <main class="mx-auto grid max-w-6xl gap-8 px-6 py-12 lg:grid-cols-3">
+    <!-- Article Reader -->
+    <article id="article-body" class="space-y-6 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8 lg:col-span-2">
+      <!-- Populated by JS -->
+    </article>
+
+    <!-- Right Sidebar: SEO Metadata + Trial CTA -->
+    <aside class="space-y-6">
+      <div id="seo-meta-card" class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+        <!-- Populated by JS -->
+      </div>
+
+      <div id="trial" class="rounded-2xl bg-indigo-950 p-6 text-white shadow-sm">
+        <h3 class="text-lg font-bold">Book a Free 2-Class Diagnostic Trial</h3>
+        <p class="mt-2 text-xs leading-relaxed text-indigo-200">
+          Experience our max-20-student batches on FC Road, Shivajinagar, Pune (Mon–Sat, 7:30 AM – 8:00 PM). Batch fee schedule is shared during your free academic counselling session.
+        </p>
+        <form id="trial-form" class="mt-4 space-y-3">
+          <input id="student-name" type="text" required placeholder="Student / Parent Name" class="w-full rounded-lg border border-indigo-800 bg-indigo-900/60 px-3 py-2 text-xs text-white placeholder-indigo-300" />
+          <select id="student-grade" class="w-full rounded-lg border border-indigo-800 bg-indigo-900/60 px-3 py-2 text-xs text-white">
+            <option>Class 9–10 Foundation (Maths &amp; Science)</option>
+            <option>Class 11–12 Board &amp; Entrance Prep (PCM)</option>
+            <option>Weekend Doubt &amp; Test Series</option>
+          </select>
+          <button type="submit" class="w-full rounded-xl bg-amber-400 px-4 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-amber-300">
+            Request Free Counselling &amp; Trial
+          </button>
+          <p id="trial-msg" class="hidden rounded-lg bg-emerald-900/70 p-2.5 text-xs text-emerald-100"></p>
+        </form>
+        <p class="mt-4 text-[11px] text-indigo-300">
+          Direct Desk: +91 98220 55667 · admissions@apexconcept.example
+        </p>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="border-t border-slate-200 py-6 text-center text-xs text-slate-500">
+    Apex Concept Coaching Academy · FC Road, Shivajinagar, Pune · 8 Years of Classroom Mentoring
+  </footer>
+
+  <script>
+    const ARTICLES = {
+      pillar: {
+        badge: "PILLAR BLOG · COMMERCIAL INVESTIGATION INTENT",
+        keyword: "best coaching institute in Pune for Class 9 to 12",
+        slug: "/blog/best-coaching-institute-pune-class-9-to-12",
+        metaTitle: "Coaching Institute in Pune for Class 9–12 | Apex Concept",
+        metaDesc: "Looking for small-batch Class 9–12 Maths & Science coaching on FC Road, Shivajinagar, Pune? See how 20-student batches, weekly tests & 1-on-1 doubts work.",
+        linksTo: ["Class 9–10 Foundation (FC Road)", "Class 11–12 PCM (Shivajinagar)", "7-Point Checklist", "Small-Batch vs Large Halls FAQs"],
+        html: `
+          <span class="inline-block rounded-full bg-indigo-50 px-3 py-1 text-xs font-semibold text-indigo-700">Pillar Guide · Commercial Investigation</span>
+          <h2 class="text-2xl font-extrabold text-slate-900 sm:text-3xl">Best Coaching Institute in Pune for Class 9 to 12: Small-Batch Programs, Weekly Testing &amp; What Parents Should Expect</h2>
+          <p class="text-sm leading-relaxed text-slate-700">Choosing a coaching institute for Grades 9 to 12 in Pune rarely fails because a student lacks effort. More often, students struggle because they sit in crowded classrooms where basic doubts pile up silently week after week.</p>
+          <p class="text-sm leading-relaxed text-slate-700">At <strong>Apex Concept Coaching Academy</strong> on <strong>FC Road, Shivajinagar, Pune</strong>, we have spent <strong>8 years mentoring Class 9–12 students</strong> in structured batches capped at <strong>20 students maximum</strong>—combining weekly individual feedback, printed concept notes, and accessible teachers rather than oversized lecture halls.</p>
+
+          <h3 class="text-lg font-bold text-slate-900 pt-2">Why Batch Size Matters for Class 9–12 Students</h3>
+          <ul class="list-disc space-y-2 pl-5 text-sm text-slate-700">
+            <li><strong>Zero Silent Doubt Accumulation:</strong> In a max-20-student classroom, students ask questions immediately instead of falling behind.</li>
+            <li><strong>Weekly Topic Quizzes &amp; Mock Reviews:</strong> Regular evaluations spot conceptual gaps early before term exams.</li>
+            <li><strong>Regular Parent Visibility:</strong> Parents receive clear progress updates throughout the academic year.</li>
+          </ul>
+          <p class="rounded-xl bg-slate-50 p-4 text-xs text-slate-700">
+            Internal Link → Not sure what to evaluate first? Read our <button onclick="switchTab('s3')" class="font-semibold text-indigo-700 underline">7-point checklist for choosing Maths &amp; Science coaching in Pune</button>.
+          </p>
+
+          <h3 class="text-lg font-bold text-slate-900 pt-2">Core Academic Tracks (Grades 9–12)</h3>
+          <div class="grid gap-4 sm:grid-cols-3">
+            <div class="rounded-xl border border-slate-200 p-4">
+              <h4 class="text-sm font-bold text-slate-900">Class 9–10 Foundation</h4>
+              <p class="mt-1 text-xs text-slate-600">Maths &amp; Science capped at 20 students, printed concept notes &amp; weekly quizzes.</p>
+              <button onclick="switchTab('s1')" class="mt-2 text-xs font-semibold text-indigo-700 hover:underline">Read FC Road Guide →</button>
+            </div>
+            <div class="rounded-xl border border-slate-200 p-4">
+              <h4 class="text-sm font-bold text-slate-900">Class 11–12 PCM Prep</h4>
+              <p class="mt-1 text-xs text-slate-600">Physics, Chemistry &amp; Maths modules, past-paper practice &amp; 1-on-1 doubt hours.</p>
+              <button onclick="switchTab('s2')" class="mt-2 text-xs font-semibold text-indigo-700 hover:underline">Read Shivajinagar Guide →</button>
+            </div>
+            <div class="rounded-xl border border-slate-200 p-4">
+              <h4 class="text-sm font-bold text-slate-900">Weekend Doubt &amp; Test Series</h4>
+              <p class="mt-1 text-xs text-slate-600">Timed mock tests, line-by-line reviews &amp; error-tracking sheets.</p>
+              <button onclick="switchTab('s4')" class="mt-2 text-xs font-semibold text-indigo-700 hover:underline">Read Testing FAQs →</button>
+            </div>
+          </div>
+
+          <h3 class="text-lg font-bold text-slate-900 pt-2">Small-Batch Coaching vs. Crowded Lecture Halls</h3>
+          <div class="overflow-x-auto">
+            <table class="w-full border-collapse text-left text-xs">
+              <thead>
+                <tr class="border-b border-slate-200 bg-slate-50 text-slate-700">
+                  <th class="p-3 font-semibold">Factor</th>
+                  <th class="p-3 font-semibold">Crowded Hall (80–150+)</th>
+                  <th class="p-3 font-semibold text-indigo-700">Apex Concept (Max 20)</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-600">
+                <tr><td class="p-3 font-medium text-slate-800">Feedback</td><td class="p-3">Bulk test scores only</td><td class="p-3 font-medium text-slate-900">Weekly individual feedback</td></tr>
+                <tr><td class="p-3 font-medium text-slate-800">Doubt Solving</td><td class="p-3">Brief after-class rush</td><td class="p-3 font-medium text-slate-900">1-on-1 doubt hours &amp; clinics</td></tr>
+                <tr><td class="p-3 font-medium text-slate-800">Try Before Joining</td><td class="p-3">Rarely offered</td><td class="p-3 font-medium text-slate-900">Free 2-class diagnostic trial</td></tr>
+              </tbody>
+            </table>
+          </div>
+        `
+      },
+      s1: {
+        badge: "SUPPORTING BLOG 1 · LOCAL TRANSACTIONAL INTENT",
+        keyword: "Class 9 and 10 foundation coaching in FC Road Pune",
+        slug: "/blog/class-9-10-foundation-coaching-fc-road-pune",
+        metaTitle: "Class 9 & 10 Foundation Coaching on FC Road, Pune",
+        metaDesc: "Small-batch Class 9 & 10 Maths and Science foundation coaching on FC Road, Pune. Max 20 students, printed notes, weekly quizzes & free 2-class trial.",
+        linksTo: ["Pillar Guide (Class 9–12)", "Weekend Test Series FAQs"],
+        html: `
+          <span class="inline-block rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700">Supporting Blog 1 · Local Transactional</span>
+          <h2 class="text-2xl font-extrabold text-slate-900 sm:text-3xl">Class 9 &amp; 10 Foundation Coaching on FC Road, Pune — Building Maths &amp; Science Clarity Early</h2>
+          <p class="text-sm leading-relaxed text-slate-700">Many students coast through middle school on memorization—only to hit a wall in Grade 9 or 10 when algebra, geometry proofs, and science concepts require genuine analytical understanding.</p>
+          <h3 class="text-lg font-bold text-slate-900">Inside Our Class 9–10 Foundation Batches</h3>
+          <ul class="list-disc space-y-2 pl-5 text-sm text-slate-700">
+            <li><strong>Maximum 20 Students:</strong> Teachers spot confusion while solving problems on the board and clarify right away.</li>
+            <li><strong>Printed Concept Notes:</strong> Concise definitions, derivations, and worked examples reduce frantic copying.</li>
+            <li><strong>Weekly Topic Quizzes &amp; Parent Updates:</strong> Steady chapter-by-chapter testing keeps exam stress low.</li>
+          </ul>
+          <p class="rounded-xl bg-slate-50 p-4 text-xs text-slate-700">
+            Internal Links → Compare all tracks in <button onclick="switchTab('pillar')" class="font-semibold text-indigo-700 underline">our complete guide to Class 9–12 coaching in Pune</button> or read <button onclick="switchTab('s4')" class="font-semibold text-indigo-700 underline">small-batch testing FAQs</button>.
+          </p>
+        `
+      },
+      s2: {
+        badge: "SUPPORTING BLOG 2 · SERVICE-SPECIFIC INTENT",
+        keyword: "Class 11 and 12 PCM coaching classes in Shivajinagar Pune",
+        slug: "/blog/class-11-12-pcm-coaching-shivajinagar-pune",
+        metaTitle: "Class 11 & 12 PCM Coaching in Shivajinagar, Pune",
+        metaDesc: "Focused Class 11–12 Physics, Chemistry & Maths coaching in Shivajinagar, Pune. Small-group batches, past-paper practice & 1-on-1 doubt hours.",
+        linksTo: ["Pillar Guide (Class 9–12)", "Weekend Test Series FAQs"],
+        html: `
+          <span class="inline-block rounded-full bg-sky-50 px-3 py-1 text-xs font-semibold text-sky-700">Supporting Blog 2 · Specific Service</span>
+          <h2 class="text-2xl font-extrabold text-slate-900 sm:text-3xl">Class 11 &amp; 12 Physics, Chemistry &amp; Mathematics Coaching in Shivajinagar, Pune</h2>
+          <p class="text-sm leading-relaxed text-slate-700">The jump from Class 10 to Class 11 increases syllabus depth rapidly. One missed concept in Physics derivations or Calculus can slow down weeks of study.</p>
+          <h3 class="text-lg font-bold text-slate-900">How Our Class 11–12 PCM Track Works</h3>
+          <ul class="list-disc space-y-2 pl-5 text-sm text-slate-700">
+            <li><strong>Small-Group Modules:</strong> Focused Physics, Chemistry, and Mathematics batches capped at 20 students.</li>
+            <li><strong>Past-Paper Practice:</strong> Regular board and entrance-style question walkthroughs.</li>
+            <li><strong>1-on-1 Doubt Hours &amp; Clinics:</strong> Resolve tricky numericals directly with faculty before moving ahead.</li>
+          </ul>
+          <p class="rounded-xl bg-slate-50 p-4 text-xs text-slate-700">
+            Internal Links → See <button onclick="switchTab('pillar')" class="font-semibold text-indigo-700 underline">our complete guide to Class 9–12 coaching in Pune</button> and <button onclick="switchTab('s4')" class="font-semibold text-indigo-700 underline">how weekend mock tests &amp; error-tracking sheets work</button>.
+          </p>
+        `
+      },
+      s3: {
+        badge: "SUPPORTING BLOG 3 · INFORMATIONAL INTENT",
+        keyword: "how to choose maths and science coaching in Pune",
+        slug: "/blog/how-to-choose-maths-science-coaching-pune",
+        metaTitle: "How to Choose Maths & Science Coaching in Pune",
+        metaDesc: "A practical Pune parent & student checklist to evaluate Class 9–12 Maths & Science coaching: batch size, doubt hours, weekly tests & trial classes.",
+        linksTo: ["Pillar Guide (Class 9–12)", "Class 9–10 Foundation", "Class 11–12 PCM"],
+        html: `
+          <span class="inline-block rounded-full bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-800">Supporting Blog 3 · Informational Checklist</span>
+          <h2 class="text-2xl font-extrabold text-slate-900 sm:text-3xl">How to Choose the Right Maths &amp; Science Coaching Institute in Pune (7-Point Checklist)</h2>
+          <ol class="list-decimal space-y-2.5 pl-5 text-sm text-slate-700">
+            <li><strong>Verify the Maximum Batch Cap:</strong> Ask the exact student limit per room (20 students vs. 100+).</li>
+            <li><strong>Check Dedicated Doubt Hours:</strong> Look for scheduled 1-on-1 doubt clinics, not rushed hallway Q&amp;A.</li>
+            <li><strong>Confirm Weekly Testing:</strong> Weekly topic quizzes catch gaps months before final exams.</li>
+            <li><strong>Ask for Error-Tracking Reviews:</strong> Scores alone don't explain why marks were lost.</li>
+            <li><strong>Check Parent Progress Updates:</strong> Regular, transparent feedback keeps families aligned.</li>
+            <li><strong>Pick a Central Location:</strong> FC Road, Shivajinagar cuts commute fatigue across central Pune.</li>
+            <li><strong>Take a Trial Class First:</strong> Use a free 2-class diagnostic trial &amp; transparent fee counselling session.</li>
+          </ol>
+          <p class="rounded-xl bg-slate-50 p-4 text-xs text-slate-700">
+            Internal Links → Explore <button onclick="switchTab('pillar')" class="font-semibold text-indigo-700 underline">our complete Class 9–12 Pune guide</button>, <button onclick="switchTab('s1')" class="font-semibold text-indigo-700 underline">Class 9–10 Foundation</button>, or <button onclick="switchTab('s2')" class="font-semibold text-indigo-700 underline">Class 11–12 PCM</button>.
+          </p>
+        `
+      },
+      s4: {
+        badge: "SUPPORTING BLOG 4 · FAQ & COMPARISON INTENT",
+        keyword: "small batch coaching vs big coaching centres in Pune",
+        slug: "/blog/small-batch-coaching-vs-large-lecture-halls-pune",
+        metaTitle: "Small-Batch Coaching vs Large Lecture Halls in Pune",
+        metaDesc: "Compare small-batch coaching (max 20 students) vs large lecture halls in Pune. See how weekly tests, error-tracking & doubt clinics work.",
+        linksTo: ["Pillar Guide (Class 9–12)", "7-Point Checklist"],
+        html: `
+          <span class="inline-block rounded-full bg-purple-50 px-3 py-1 text-xs font-semibold text-purple-700">Supporting Blog 4 · FAQs &amp; Comparison</span>
+          <h2 class="text-2xl font-extrabold text-slate-900 sm:text-3xl">Small-Batch Coaching vs. Large Lecture Halls in Pune — Weekend Tests &amp; Doubt FAQs</h2>
+          <div class="space-y-4 text-sm text-slate-700">
+            <div>
+              <h3 class="font-bold text-slate-900">Do small batches test rigorously enough?</h3>
+              <p class="mt-1">Yes. Our Weekend Doubt &amp; Test Series runs timed mock tests with line-by-line solution reviews and personalized error-tracking sheets for every student.</p>
+            </div>
+            <div>
+              <h3 class="font-bold text-slate-900">Why cap batches at 20 students?</h3>
+              <p class="mt-1">Faculty track each learner's recurring calculation and conceptual mistakes and give weekly individual feedback.</p>
+            </div>
+            <div>
+              <h3 class="font-bold text-slate-900">How can parents evaluate the teaching fit?</h3>
+              <p class="mt-1">Every new Grade 9–12 student gets a free 2-class diagnostic trial plus a transparent academic counselling session.</p>
+            </div>
+          </div>
+          <p class="rounded-xl bg-slate-50 p-4 text-xs text-slate-700">
+            Internal Links → Back to <button onclick="switchTab('pillar')" class="font-semibold text-indigo-700 underline">our complete guide to Class 9–12 coaching in Pune</button> or <button onclick="switchTab('s3')" class="font-semibold text-indigo-700 underline">7-point coaching checklist</button>.
+          </p>
+        `
+      }
+    };
+
+    window.switchTab = (key) => {
+      const a = ARTICLES[key];
+      if (!a) return;
+      document.getElementById("article-body").innerHTML = a.html;
+      document.getElementById("seo-meta-card").innerHTML = `
+        <p class="text-[11px] font-bold uppercase tracking-wider text-indigo-700">${a.badge}</p>
+        <h3 class="mt-2 text-sm font-bold text-slate-900">On-Page SEO Metadata</h3>
+        <dl class="mt-3 space-y-2 text-xs text-slate-600">
+          <div><dt class="font-semibold text-slate-800">Primary Keyword:</dt><dd class="mt-0.5 rounded bg-slate-100 px-2 py-1 font-mono text-[11px]">${a.keyword}</dd></div>
+          <div><dt class="font-semibold text-slate-800">URL Slug:</dt><dd class="mt-0.5 font-mono text-[11px] text-indigo-700">${a.slug}</dd></div>
+          <div><dt class="font-semibold text-slate-800">Title Tag:</dt><dd class="mt-0.5">${a.metaTitle}</dd></div>
+          <div><dt class="font-semibold text-slate-800">Meta Description:</dt><dd class="mt-0.5">${a.metaDesc}</dd></div>
+          <div><dt class="font-semibold text-slate-800">Internal Links:</dt><dd class="mt-0.5">${a.linksTo.join(" · ")}</dd></div>
+        </dl>
+      `;
+
+      document.querySelectorAll(".tab-btn").forEach((btn) => {
+        const active = btn.dataset.tab === key;
+        btn.className = active
+          ? "tab-btn rounded-xl bg-indigo-500 px-4 py-2 text-xs font-semibold text-white shadow"
+          : "tab-btn rounded-xl border border-white/20 bg-white/10 px-4 py-2 text-xs font-medium text-slate-200 hover:bg-white/20";
+      });
+    };
+
+    document.getElementById("cluster-tabs")?.addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (btn) window.switchTab(btn.dataset.tab);
+    });
+
+    document.getElementById("trial-form")?.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("student-name").value.trim();
+      const grade = document.getElementById("student-grade").value;
+      const msg = document.getElementById("trial-msg");
+      msg.textContent = `Trial request noted for ${name} (${grade}). Call +91 98220 55667 for your free academic counselling slot.`;
+      msg.classList.remove("hidden");
+    });
+
+    const initialTab = new URLSearchParams(window.location.search).get("tab") || "pillar";
+    window.switchTab(ARTICLES[initialTab] ? initialTab : "pillar");
+  </script>
+</body>
+</html>
